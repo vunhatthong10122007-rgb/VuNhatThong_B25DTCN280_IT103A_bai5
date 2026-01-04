@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(235, 251, 252);
+}
+
+.box1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box2{
+    background-color: #0099cc;
+    color: white ;
+    text-align: center;
+}
+
+.c1{
+    font-style: italic;
+}
+
+h2{
+    color: #0066cc;
+}
+
+.cham:hover{
+    color: rgb(0, 153, 255);
+}
+
+.in{
+    color: rgb(0, 153, 255);
+    font-style: italic;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.no{
+    font-style: italic;
+    color: red;
+}
+
+.c:hover{
+    color: cadetblue;
+}
+

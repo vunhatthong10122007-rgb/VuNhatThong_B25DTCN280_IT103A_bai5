@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- để link file CSS vào html -->
+     <link rel="stylesheet" href="./index.css">
+    <!-- codeCSS -->
+    <style>
+        p {
+            color: pink;
+        }
+
+        /* class select: dấu . */
+        .ttk2{
+            color: orange;
+        }
+        /* id select: dấu # */
+        #ttk1{
+            color: brown;
+            font-size: 50px
+        }
+        /* pseuodo select dùng cho cử chỉ người dùng */
+        .ttk2:hover{
+            /* chỉnh màu  */
+            background-color: rgb(13, 13, 13,13);
+            /* chỉnh khoảng cách của chữ  */
+            font-size: 50px;
+            /* chỉnh chữ, căn chữ */
+            text-align: center;
+            text-decoration: line-through;
+            /* bằng bằng */
+            text-align: justify; 
+        }
+
+        .ttk2{
+            text-transform: capitalize;
+        }
+
+        .kkk{
+            /* để dãn cách kí tự với nhau  */
+            line-height: 2;
+            letter-spacing: 10px;
+        }
+        
+
+        .haha{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            font-weight: 900;
+            font-style: italic;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- dùng 3 cách để code CSS -->
+     <!-- Ccahs 1:Inline CSS -->
+    <h1 style="color: blue; background-color: rgb(226, 143, 206);">Giới thiệu bản thân</h1>
+    <!-- cách 2 :internal CSS (code ở head)-->
+
+    <p style="color: rgb(74, 8, 229);">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Quam excepturi corrupti voluptatem nobis delectus eos quidem provident,
+        nihil nam at rem quia laudantium accusamus earum quos velit porro, ex qui!
+    </p>
+    <div class="kkk">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Ea maxime optio, velit inventore atque, 
+        debitis qui quibusdam vitae quisquam amet provident eum 
+        temporibus cupiditate accusamus sint totam obcaecati magnam minima.
+    </div>
+
+    <h1 class="ttk2">Get hub kja kia loá </h1>
+    <h2 id="ttk1">aa</h2>
+    <h3 class="ttk2">a</h3>
+
+    <ul class="haha">
+        <li>ka</li>
+        <li>me</li>
+        <li>đi</li>
+        <li>ngủ</li>
+    </ul>
+</body>
+</html>
